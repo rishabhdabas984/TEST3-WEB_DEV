@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Layout</title>
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .header {
+            grid-column: 1 / 4;
+            background-color: rgb(123, 187, 217);
+        }
+
+        .sidebar {
+            background-color: pink;
+        }
+
+        .main {
+            grid-column: 2 / 4;
+            background-color: greenyellow;
+        }
+
+        .box1 {
+            background-color: rgb(221, 221, 91);
+        }
+
+        .box2 {
+            background-color: violet;
+        }
+
+        .box3 {
+            background-color: aquamarine;
+        }
+
+        .footer {
+            grid-column: 1 / 4;
+            background-color: gray;
+        }
+
+        .item {
+            padding: 35px;
+            text-align: center;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Grid Layout</h2>
+    <div class="container">
+        <div class="item header">Header</div>
+        <div class="item sidebar">Sidebar</div>
+        <div class="item main">Main Content</div>
+        <div class="item box1">Box 1</div>
+        <div class="item box2">Box 2</div>
+        <div class="item box3">Box 3</div>
+        <div class="item footer">Footer</div>
+    </div>
+</body>
+</html>

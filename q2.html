@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex box</title>
+
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .header {
+            padding: 30px;
+            text-align: center;
+            background-color: rgb(22, 158, 216);
+        }
+
+        .footer {
+            background-color:rgb(123, 32, 123);
+            padding: 30px;
+            text-align: center;
+        }
+        .middle {
+            display: flex;
+            gap: 10px;
+        }
+
+        .sidebar {
+            width: 25%;
+            background-color: rgb(255, 116, 98);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+
+        .content1 {
+            background-color: greenyellow;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .content2 {
+            background-color: yellow;
+            padding: 35px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">Header</div>
+        <div class="middle">
+            <div class="sidebar">Sidebar</div>
+            <div class="content">
+                <div class="content1">Content 1</div>
+                <div class="content2">Content 2</div>
+            </div>
+        </div>
+        <div class="footer">Footer</div>
+    </div>
+</body>
+</html>
